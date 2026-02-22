@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>الذكاء الاصطناعي التوليدي - قانون أوم</title>
+<style>
+body{font-family:Arial;background:#f0f0f5;margin:0;direction:rtl}
+header{background:#4CAF50;color:white;padding:15px;text-align:center}
+.hero{background:#e8f5e9;padding:20px;text-align:center}
+.container{display:flex;flex-wrap:wrap;justify-content:center;padding:20px}
+.card{background:white;border-radius:10px;box-shadow:0 2px 5px rgba(0,0,0,0.2);margin:10px;padding:15px;width:300px}
+footer{background:#4CAF50;color:white;text-align:center;padding:10px}
+
+/* المحاكاة */
+.simulator{
+background:white;
+width:420px;
+margin:20px auto;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.3);
+text-align:center;
+}
+
+#battery{background:red;color:white;width:90px;height:40px;line-height:40px;margin:auto;border-radius:5px}
+#switch{margin:10px;padding:5px 10px}
+#bulb{width:70px;height:70px;border-radius:50%;background:#403f3f;margin:15px auto}
+.on{background:yellow;box-shadow:0 0 25px yellow}
+
+.wire{height:5px;background:black;margin:5px}
+
+input[type=range]{width:200px}
+
+/* شات بوت */
+.chatbot{
+background:white;
+width:380px;
+margin:20px auto;
+padding:15px;
+border-radius:10px;
+box-shadow:0 2px 5px rgba(0,0,0,0.3);
+}
+
+#chatbox{border:1px solid #ccc;height:200px;overflow-y:auto;padding:10px;background:#f9f9f9}
+button{background:#4CAF50;color:white;border:none;padding:6px 10px;cursor:pointer}
+button:hover{background:#45a049}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🧠 درس بالذكاء الاصطناعي التوليدي</h1>
+<nav>
+<a href="index1.html">الرئيسية</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>قانون أوم + محاكاة دائرة كهربائية تفاعلية</h2>
+<p>بطارية + أسلاك + مفتاح + مقاومة متغيرة + مصباح</p>
+</section>
+
+<section class="container">
+
+<div class="card">
+<h3>🎯 أهداف الدرس</h3>
+<ul>
+<li>أن يعرّف الطالب قانون أوم.</li>
+<li>أن يميّز العلاقة بين الجهد والتيار والمقاومة.</li>
+<li>أن يحسب التيار أو الجهد أو المقاومة باستخدام قانون أوم.</li>
+<li>أن يفسر تأثير المقاومة على شدة إضاءة المصباح.</li>
+<li>أن يستخدم محاكاة تفاعلية لفهم الدائرة الكهربائية.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📋 تحضير الدرس</h3>
+<ul>
+<li>تهيئة المتعلمين بسؤال: ماذا يحدث إذا زادت المقاومة؟</li>
+<li>عرض تمهيدي لقانون أوم.</li>
+<li>التأكد من جاهزية المحاكاة التفاعلية.</li>
+<li>توضيح أهداف النشاط العملي.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧰 الأدوات المستخدمة</h3>
+<ul>
+<li>حاسوب أو جهاز لوحي.</li>
+<li>جهاز عرض (Data Show).</li>
+<li>محاكاة دائرة كهربائية تفاعلية.</li>
+<li>شات بوت ذكي للمساعدة في الحل.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📝 خطة سير الدرس</h3>
+<ul>
+<li><strong>التمهيد:</strong> سؤال شفهي حول العلاقة بين الجهد والتيار.</li>
+<li><strong>العرض:</strong> شرح قانون أوم باستخدام الصيغة الرياضية.</li>
+<li><strong>النشاط:</strong> استخدام المحاكاة لتغيير المقاومة وملاحظة الإضاءة.</li>
+<li><strong>التطبيق:</strong> حل مسائل باستخدام الشات بوت.</li>
+<li><strong>الختام:</strong> تلخيص المفاهيم الأساسية.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📐 قانون أوم</h3>
+<p>I = V ÷ R</p>
+<ul>
+<li>V الجهد</li>
+<li>I التيار</li>
+<li>R المقاومة</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧮 مثال</h3>
+<p>إذا كان V=12 و R=4</p>
+<p>I = 12 ÷ 4 = 3 أمبير</p>
+</div>
+
+<div class="card">
+<h3>✅ التقويم</h3>
+<ul>
+<li>اكتب صيغة قانون أوم.</li>
+<li>كيف تتغير شدة التيار إذا زادت المقاومة؟</li>
+<li>احسب التيار إذا كان V=6 و R=2.</li>
+</ul>
+</div>
+
+</section>
+
+<!-- المحاكاة -->
+<div class="simulator">
+<h3>⚡ محاكاة الدائرة الكهربائية</h3>
+
+<div id="battery">بطارية 12V</div>
+
+<div class="wire"></div>
+<button id="switch" onclick="toggleSwitch()">🔘 مفتاح: مغلق</button>
+<div class="wire"></div>
+
+<p>المقاومة المتغيرة (أوم):</p>
+<input type="range" min="1" max="10" value="5" id="resistor" oninput="updateCircuit()">
+<span id="rValue">5</span> Ω
+
+<div class="wire"></div>
+<div id="bulb"></div>
+
+<p id="status"></p>
+<p id="math"></p>
+</div>
+
+<!-- شات بوت -->
+<div class="chatbot">
+<h3>🤖 شات بوت قانون أوم</h3>
+<div id="chatbox"></div><br>
+<input id="userInput" placeholder="مثال: V=12 , R=4" style="width:70%">
+<button onclick="askBot()">أرسل</button>
+</div>
+
+<footer>الذكاء الاصطناعي التوليدي – قانون أوم</footer>
+
+<script>
+let V=12;
+let R=5;
+let isOn=false;
+
+function toggleSwitch(){
+isOn=!isOn;
+document.getElementById("switch").innerText=isOn?"🔘 مفتاح: مفتوح":"🔘 مفتاح: مغلق";
+updateCircuit();
+}
+
+function updateCircuit(){
+R=document.getElementById("resistor").value;
+document.getElementById("rValue").innerText=R;
+let bulb=document.getElementById("bulb");
+let status=document.getElementById("status");
+let math=document.getElementById("math");
+
+if(isOn){
+let I=V/R;
+bulb.classList.add("on");
+bulb.style.opacity=I/3;
+status.innerHTML="✅ الدائرة مغلقة، التيار يمر في الدائرة.";
+math.innerHTML=`حسب قانون أوم: I = V ÷ R = ${V} ÷ ${R} = ${I.toFixed(2)} أمبير`;
+}
+else{
+bulb.classList.remove("on");
+bulb.style.opacity=0.3;
+status.innerHTML="❌ الدائرة مفتوحة، لا يمر تيار كهربائي.";
+math.innerHTML="";
+}
+}
+
+/* الشات بوت */
+function askBot(){
+let chat=document.getElementById("chatbox");
+let input=document.getElementById("userInput");
+let text=input.value;
+if(text=="")return;
+
+chat.innerHTML+=`<p><b>أنت:</b> ${text}</p>`;
+
+let response="";
+
+if(/قانون أوم/i.test(text)){
+response="قانون أوم: I = V ÷ R";
+}
+else if(/زادت المقاومة/i.test(text)){
+response="إذا زادت المقاومة فإن شدة التيار تقل حسب قانون أوم.";
+}
+else if(/V\s*=\s*6/i.test(text)&&/R\s*=\s*2/i.test(text)){
+response="نستخدم قانون أوم: I = V ÷ R = 6 ÷ 2 = 3 أمبير";
+}
+else{
+let v=text.match(/V\s*=\s*(\d+)/i);
+let r=text.match(/R\s*=\s*(\d+)/i);
+let i=text.match(/I\s*=\s*(\d+)/i);
+
+if(v&&r&&!i){
+let I=v[1]/r[1];
+response=`I = V ÷ R = ${v[1]} ÷ ${r[1]} = ${I} أمبير`;
+}
+else if(i&&r&&!v){
+let V=i[1]*r[1];
+response=`V = I × R = ${i[1]} × ${r[1]} = ${V} فولت`;
+}
+else if(v&&i&&!r){
+let R=v[1]/i[1];
+response=`R = V ÷ I = ${v[1]} ÷ ${i[1]} = ${R} أوم`;
+}
+else{
+response="اسأل عن قانون أوم أو أدخل قيمتين مثل: V=12 , R=4";
+}
+}
+
+chat.innerHTML+=`<p><b>🤖 البوت:</b> ${response}</p>`;
+chat.scrollTop=chat.scrollHeight;
+input.value="";
+}
+</script>
+
+</body>
+</html>

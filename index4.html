@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>درس الذكاء الاصطناعي</title>
+
+<style>
+body{
+  font-family: Tahoma, Arial;
+  margin:0;
+  background:#f4f6f9;
+  direction:rtl;
+}
+
+header{
+  background:#1976d2;
+  color:white;
+  padding:15px;
+  text-align:center;
+}
+
+.hero{
+  background:#e3f2fd;
+  padding:20px;
+  text-align:center;
+}
+
+.container{
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+  gap:15px;
+  padding:20px;
+}
+
+.card{
+  background:white;
+  border-radius:10px;
+  padding:15px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+
+.card h3{
+  color:#1976d2;
+}
+
+footer{
+  background:#1976d2;
+  color:white;
+  text-align:center;
+  padding:10px;
+}
+
+/* البوت */
+.chatbot{
+  background:#fff;
+  border-radius:10px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.2);
+  padding:15px;
+  margin:20px;
+}
+
+#chat{
+  height:300px;
+  overflow-y:auto;
+  border:1px solid #ccc;
+  padding:10px;
+  background:#f9f9f9;
+}
+
+input{
+  width:75%;
+  padding:8px;
+}
+
+button{
+  padding:8px 12px;
+  background:#1976d2;
+  color:white;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>درس باستخدام الذكاء الاصطناعي</h1>
+<nav>
+<a href="index1.html">الرئيسية</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>مكونات الدائرة الكهربائية – أنواع التوصيل – قانون أوم</h2>
+<p>شرح + أمثلة + مسائل تُحل بالذكاء الاصطناعي</p>
+</section>
+
+<section class="container">
+
+<div class="card">
+<h3>🎯 أهداف الدرس</h3>
+<ul>
+<li>التعرف على مكونات الدائرة الكهربائية.</li>
+<li>التمييز بين التوصيل على التوالي والتوازي.</li>
+<li>فهم العلاقة بين الجهد والتيار والمقاومة.</li>
+<li>استخدام الذكاء الاصطناعي في الحل والتفسير.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🔌 مكونات الدائرة الكهربائية</h3>
+<ul>
+<li>بطارية (مصدر طاقة).</li>
+<li>أسلاك توصيل.</li>
+<li>مصباح أو مقاومة.</li>
+<li>مفتاح كهربائي.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🔗 التوصيل على التوالي</h3>
+<ul>
+<li>مسار واحد للتيار.</li>
+<li>تعطل عنصر يؤدي لانطفاء الجميع.</li>
+<li>التيار متساوٍ في جميع الأجزاء.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🔀 التوصيل على التوازي</h3>
+<ul>
+<li>أكثر من مسار للتيار.</li>
+<li>تعطل عنصر لا يؤثر على البقية.</li>
+<li>الجهد متساوٍ في كل فرع.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📘 قانون أوم</h3>
+<p style="text-align:center;font-size:20px;">
+V = I × R
+</p>
+<ul>
+<li>V : الجهد (فولت)</li>
+<li>I : التيار (أمبير)</li>
+<li>R : المقاومة (أوم)</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>🧮 مثال محلول</h3>
+<p>
+إذا كان:
+<br> I = 2 أمبير  
+<br> R = 5 أوم  
+</p>
+<p>
+الحل:
+<br>
+V = I × R = 2 × 5 = 10 فولت
+</p>
+</div>
+
+</section>
+
+<!-- ================== البوت ================== -->
+<div class="chatbot">
+<h3>🤖 بوت حل المعادلات والشرح</h3>
+<div id="chat"></div>
+<br>
+<input type="text" id="userInput" placeholder="اكتب مثل: V=12 , R=4 أو I=2 , R=5">
+<button onclick="send()">إرسال</button>
+</div>
+
+<footer>
+درس الذكاء الاصطناعي – الدوائر الكهربائية وقانون أوم
+</footer>
+
+<script>
+function bot(msg){
+  let chat=document.getElementById("chat");
+  chat.innerHTML += "<p><b>🤖 البوت:</b> "+msg+"</p>";
+  chat.scrollTop=chat.scrollHeight;
+}
+
+function user(msg){
+  let chat=document.getElementById("chat");
+  chat.innerHTML += "<p><b>👨‍🎓 أنت:</b> "+msg+"</p>";
+}
+
+bot("مرحبًا 👋 أنا مساعدك الذكي في الدوائر الكهربائية وقانون أوم.");
+bot("اكتب قيمتين من V أو I أو R وسأحسب الثالثة مع الشرح.");
+bot("مثال: I=2 , R=5");
+
+function send(){
+  let input=document.getElementById("userInput");
+  let text=input.value;
+  if(text==="") return;
+
+  user(text);
+
+  let V=null,I=null,R=null;
+
+  let vMatch=text.match(/V\s*=\s*(\d+\.?\d*)/i);
+  let iMatch=text.match(/I\s*=\s*(\d+\.?\d*)/i);
+  let rMatch=text.match(/R\s*=\s*(\d+\.?\d*)/i);
+
+  if(vMatch) V=parseFloat(vMatch[1]);
+  if(iMatch) I=parseFloat(iMatch[1]);
+  if(rMatch) R=parseFloat(rMatch[1]);
+
+  let response="";
+
+  if(V!==null && I!==null && R===null){
+    R=V/I;
+    response =
+    "نستخدم قانون أوم: V = I × R<br>" +
+    "نحوّل لإيجاد المقاومة: R = V ÷ I<br>" +
+    "R = "+V+" ÷ "+I+" = "+R+" أوم";
+  }
+  else if(V!==null && R!==null && I===null){
+    I=V/R;
+    response =
+    "نستخدم قانون أوم: V = I × R<br>" +
+    "نحوّل لإيجاد التيار: I = V ÷ R<br>" +
+    "I = "+V+" ÷ "+R+" = "+I+" أمبير";
+  }
+  else if(I!==null && R!==null && V===null){
+    V=I*R;
+    response =
+    "نستخدم قانون أوم: V = I × R<br>" +
+    "نعوض القيم:<br>" +
+    "V = "+I+" × "+R+" = "+V+" فولت";
+  }
+  else{
+    response="❌ الرجاء إدخال قيمتين فقط من (V أو I أو R) مثل: V=12 , R=4";
+  }
+
+  bot(response);
+  input.value="";
+}
+</script>
+
+</body>
+</html>
